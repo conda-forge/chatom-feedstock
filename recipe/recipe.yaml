@@ -1,5 +1,5 @@
 context:
-  version: "0.2.6"
+  version: "0.2.8"
 
 package:
   name: chatom
@@ -7,12 +7,15 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/chatom/chatom-${{ version }}.tar.gz
-  sha256: ef4480f683bcd65069b6919d95c7dacb0862bae462b047ac72cf0690326072e0
+  sha256: bf23e58a39d3368988102f8899abb65fdda5103139b814d3c0b9ba4247f5b0e1
 
 build:
   script: python -m pip install . -vv --no-deps --no-build-isolation
   noarch: python
   number: 0
+  python:
+    entry_points:
+      - chatom-mcp = chatom.mcp.cli:main
 
 requirements:
   host:
