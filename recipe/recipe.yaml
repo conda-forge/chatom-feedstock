@@ -1,5 +1,5 @@
 context:
-  version: "0.2.10"
+  version: "0.2.11"
 
 package:
   name: chatom
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/chatom/chatom-${{ version }}.tar.gz
-  sha256: 4b9f72f41a2168f475fd86595da8e41ac254234d36ae20370f881ae1b270bb5e
+  sha256: 9e14a754b412b92fac2ffd5a990d1b37820d8741ceba798b8ff81d5cd7815503
 
 build:
   script: python -m pip install . -vv --no-deps --no-build-isolation
